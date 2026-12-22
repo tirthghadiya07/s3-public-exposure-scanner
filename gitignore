@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+.pytest_cache/
+*.csv
+*.json
+.aws/
+.env
